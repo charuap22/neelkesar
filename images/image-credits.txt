@@ -1,3 +1,18 @@
 # One line per image you use: output file name, source link, photographer, licence.
 # Example:
 # indigo-dabu-straight-kurta-1.webp  https://www.pexels.com/photo/...  Jane Doe  Pexels licence
+
+indigo-dabu-straight-kurta  https://www.pexels.com/photo/13554746/  Nandu Vasudevan  Pexels licence
+saffron-khadi-a-line-kurta  https://www.pexels.com/photo/8771006/  Gustavo Fring  Pexels licence
+rust-mangalgiri-cotton-kurta  https://www.pexels.com/photo/12279088/  Surendra Basnet  Pexels licence
+ivory-chanderi-kurta-zari-border  https://www.pexels.com/photo/20788490/  Xena Fashion  Pexels licence
+off-white-jamdani-short-kurta  https://www.pexels.com/photo/18059057/  veeru edits  Pexels licence
+charcoal-khadi-kurta  https://www.pexels.com/photo/33785213/  Jinshu Pulpatta  Pexels licence
+phulkari-style-cotton-dupatta  https://www.pexels.com/photo/34251604/  ArrN Capture  Pexels licence
+kota-doria-dupatta  https://www.pexels.com/photo/13860638/  Samir Ali  Pexels licence
+indigo-ikat-stole  https://www.pexels.com/photo/6850847/  Teona Swift  Pexels licence
+ikat-cushion-covers-set-of-2  https://www.pexels.com/photo/37023122/  Sami Raad  Pexels licence
+handwoven-table-runner  https://www.pexels.com/photo/34232560/  Марина Кулясова  Pexels licence
+gift-set-dupatta-cushion-pair  https://www.pexels.com/photo/11055170/  Ayşin S.  Pexels licence
+_site/home-banner (pexels-photo-3585855.jpg)  https://www.pexels.com/photo/3585855/  Agung Pandit Wiguna  Pexels licence
+_site/meet-the-weaver (pexels-photo-8207648.jpg)  https://www.pexels.com/photo/8207648/  Nishant Das  Pexels licence
