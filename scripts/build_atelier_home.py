@@ -197,11 +197,11 @@ def home():
     # 5. Meet the weaver on deep indigo.
     sections["meet_the_weaver"] = {"type": "meet-the-weaver", "settings": {
         "image": WEAVER_IMAGE, "image_position": "left",
-        "eyebrow": "Meet the weaver", "weaver_name": "Gurmeet Kaur",
+        "eyebrow": "Meet the weaver", "weaver_name": "Kuldeep Kaur",
         "village": "Village near Ludhiana, Punjab",
         "quote": "My mother taught me on this loom. A khes takes me two days, "
                  "and I can tell you which thread came from which spool.",
-        "story": "<p>Gurmeet has woven cotton for over twenty years. She works on a pit loom at home "
+        "story": "<p>Kuldeep has woven cotton for over twenty years. She works on a pit loom at home "
                  "and weaves the checked khes for our bedsheets, about two metres a day.</p>",
         "product": "punjabi-khes-checked-bedsheet", "product_label": "Woven by her",
         "background_color": INDIGO, "text_color": PORCELAIN,
