@@ -130,14 +130,14 @@
         "section_height_custom": 50,
         "background_color": "rgba(0,0,0,0)",
         "toggle_overlay": true,
-        "overlay_color": "#1B2547B3",
-        "overlay_style": "gradient",
+        "overlay_color": "#1B254799",
+        "overlay_style": "solid",
         "gradient_direction": "to top",
         "blurred_reflection": false,
         "reflection_opacity": 75,
         "padding-block-start": 0,
         "padding-block-end": 72,
-        "image_1": "shopify://shop_images/pexels-photo-1421176.jpg"
+        "image_1": "shopify://shop_images/pexels-photo-18038058.jpg"
       }
     },
     "rooms": {

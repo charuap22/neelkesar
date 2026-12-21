@@ -26,7 +26,7 @@ KEEP = ROOT / "theme"
 PORCELAIN, INDIGO, KESAR, SAFFRON, STONE = "#FAFAF8", "#1B2547", "#E39B2D", "#F3C77A", "#ECECE8"
 FG, BG = "{{ settings.color_palette.foreground }}", "{{ settings.color_palette.background }}"
 
-HERO_IMAGE = "shopify://shop_images/pexels-photo-1421176.jpg"
+HERO_IMAGE = "shopify://shop_images/pexels-photo-18038058.jpg"
 WEAVER_IMAGE = "shopify://shop_images/pexels-photo-8207648.jpg"
 BEDROOM_IMAGE = "shopify://shop_images/pexels-photo-7765000.jpg"
 GIFT_IMAGE = "shopify://shop_images/pexels-photo-11055170.jpg"
@@ -166,8 +166,8 @@ def home():
         "content_direction": "column",
         "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "flex-end",
-        "gap": 20, "toggle_overlay": True, "overlay_color": "#1B2547B3",
-        "overlay_style": "gradient", "gradient_direction": "to top",
+        "gap": 20, "toggle_overlay": True, "overlay_color": "#1B254799",
+        "overlay_style": "solid", "gradient_direction": "to top",
         "padding-block-start": 0, "padding-block-end": 72,
     })
     sections["hero"] = hero
