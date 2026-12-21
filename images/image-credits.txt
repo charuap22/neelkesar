@@ -16,3 +16,17 @@ handwoven-table-runner  https://www.pexels.com/photo/34232560/  Марина К�
 gift-set-dupatta-cushion-pair  https://www.pexels.com/photo/11055170/  Ayşin S.  Pexels licence
 _site/home-banner (pexels-photo-3585855.jpg)  https://www.pexels.com/photo/3585855/  Agung Pandit Wiguna  Pexels licence
 _site/meet-the-weaver (pexels-photo-8207648.jpg)  https://www.pexels.com/photo/8207648/  Nishant Das  Pexels licence
+
+# Home textiles range (added 2026-12-21). The clothing lines above are for archived products.
+phulkari-embroidered-cushion-cover  https://www.pexels.com/photo/39333410/  José Maria Ali Anaya Ccallocunto  Pexels licence
+khadi-striped-throw  https://www.pexels.com/photo/15221845/  Dhally Romy  Pexels licence
+panja-cotton-durrie  https://www.pexels.com/photo/36819963/  Ayşegül Aytören  Pexels licence
+indigo-handloom-bedcover  https://www.pexels.com/photo/13466076/  Caro S.  Pexels licence
+punjabi-khes-checked-bedsheet  https://www.pexels.com/photo/7765000/  Anastasia Prideina  Pexels licence
+mulmul-cotton-dohar  https://www.pexels.com/photo/20191562/  Beyzaa  Pexels licence
+mulmul-napkins-set-of-4  https://www.pexels.com/photo/13756216/  Amar Preciado  Pexels licence
+handwoven-placemats-set-of-4  https://www.pexels.com/photo/19870051/  Jonathan Borba  Pexels licence
+handloom-striped-bath-towel  https://www.pexels.com/photo/30982437/  Karen Laårk Boshoff  Pexels licence
+cotton-hand-towels-set-of-2  https://www.pexels.com/photo/2672634/  Engin Akyurt  Pexels licence
+gift-set-runner-and-cushion-pair  https://www.pexels.com/photo/11055170/  Ayşin S.  Pexels licence
+_site/atelier-hero (pexels-photo-1421176.jpg)  https://www.pexels.com/photo/1421176/  Isabelle Taylor  Pexels licence
