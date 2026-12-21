@@ -238,10 +238,14 @@ def home():
 def product_page():
     path = THEME / "templates/product.json"
     header, data = load(path)
-    for section in data["sections"].values():
-        for block in (section.get("blocks") or {}).values():
+    def walk(blocks):
+        for block in (blocks or {}).values():
             if block["type"] == "size-guide":
                 block["settings"]["link_text"] = "Dimensions & care"
+            walk(block.get("blocks"))
+
+    for section in data["sections"].values():
+        walk(section.get("blocks"))
     save(path, header, data)
     return path
 
