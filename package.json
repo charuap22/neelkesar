@@ -1,0 +1,12 @@
+{
+  "name": "kesar-loom",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "images": "node scripts/convert-images.mjs",
+    "products": "python3 data/build_products.py"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}

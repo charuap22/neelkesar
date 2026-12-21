@@ -1,0 +1,338 @@
+{%- comment -%}
+  Size guide drawer (theme block)
+  Add it to the product page next to the size picker. The "Size guide" link
+  opens a slide-out panel with the chart and a cm / inches switch.
+
+  Which chart it shows, first match wins:
+    1. the product's metafield custom.size_chart
+    2. the custom.size_chart metafield of the first of the product's
+       collections that has one
+    3. the chart picked in this block's settings
+  Charts are "Size chart" metaobjects (see docs/size-charts.md).
+{%- endcomment -%}
+
+{%- liquid
+  assign p = closest.product | default: product
+  assign chart = nil
+
+  if p.metafields.custom.size_chart.value != blank
+    assign chart = p.metafields.custom.size_chart.value
+  endif
+
+  if chart == nil
+    for c in p.collections
+      if c.metafields.custom.size_chart.value != blank
+        assign chart = c.metafields.custom.size_chart.value
+        break
+      endif
+    endfor
+  endif
+
+  if chart == nil and block.settings.fallback_chart != blank
+    assign chart = block.settings.fallback_chart
+  endif
+
+  assign dialog_id = 'kl-size-guide-' | append: block.id
+-%}
+
+{%- if chart != nil -%}
+  {%- liquid
+    assign columns = chart.columns.value | split: ','
+    assign rows = chart.rows.value | newline_to_br | split: '<br />'
+  -%}
+  <kl-size-guide class="kl-size-guide" data-default-unit="{{ block.settings.default_unit }}" {{ block.shopify_attributes }}>
+    <button type="button" class="kl-size-guide__trigger" aria-haspopup="dialog" aria-controls="{{ dialog_id }}">
+      <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.5" d="M2 8h20v8H2zM6 8v3M10 8v4M14 8v3M18 8v4"/>
+      </svg>
+      {{ block.settings.link_text }}
+    </button>
+
+    <dialog class="kl-size-guide__dialog" id="{{ dialog_id }}" aria-labelledby="{{ dialog_id }}-title">
+      <div class="kl-size-guide__panel">
+        <div class="kl-size-guide__header">
+          <h2 class="kl-size-guide__title" id="{{ dialog_id }}-title">{{ chart.name.value | default: block.settings.link_text }}</h2>
+          <button type="button" class="kl-size-guide__close" data-close aria-label="Close size guide">
+            <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24">
+              <path fill="none" stroke="currentColor" stroke-width="1.5" d="M5 5l14 14M19 5L5 19"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="kl-size-guide__units" role="group" aria-label="Units">
+          <button type="button" data-unit="cm" aria-pressed="true">cm</button>
+          <button type="button" data-unit="in" aria-pressed="false">inches</button>
+        </div>
+
+        <div class="kl-size-guide__table-wrap">
+          <table class="kl-size-guide__table">
+            <thead>
+              <tr>
+                {%- for col in columns -%}
+                  <th scope="col">{{ col | strip }}</th>
+                {%- endfor -%}
+              </tr>
+            </thead>
+            <tbody>
+              {%- for row in rows -%}
+                {%- assign row_clean = row | strip -%}
+                {%- if row_clean == blank -%}{%- continue -%}{%- endif -%}
+                {%- assign cells = row_clean | split: ',' -%}
+                <tr>
+                  {%- for cell in cells -%}
+                    {%- assign value = cell | strip -%}
+                    {%- if forloop.first -%}
+                      <th scope="row">{{ value }}</th>
+                    {%- else -%}
+                      <td data-cm="{{ value }}">{{ value }}</td>
+                    {%- endif -%}
+                  {%- endfor -%}
+                </tr>
+              {%- endfor -%}
+            </tbody>
+          </table>
+        </div>
+
+        {%- if chart.note.value != blank -%}
+          <p class="kl-size-guide__note">{{ chart.note.value | newline_to_br }}</p>
+        {%- endif -%}
+
+        {%- if block.settings.page != blank -%}
+          <a class="kl-size-guide__page-link" href="{{ block.settings.page.url }}">{{ block.settings.page_link_text }}</a>
+        {%- endif -%}
+      </div>
+    </dialog>
+  </kl-size-guide>
+{%- elsif request.design_mode -%}
+  <p class="kl-size-guide__empty" {{ block.shopify_attributes }}>
+    Size guide: no chart found. Pick a fallback chart in this block, or set the Size chart metafield on this product or its collection.
+  </p>
+{%- endif -%}
+
+{% stylesheet %}
+  .kl-size-guide__trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0;
+    background: none;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+  .kl-size-guide__dialog {
+    margin: 0 0 0 auto;
+    padding: 0;
+    width: min(480px, 100vw);
+    max-width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border: 0;
+    background-color: var(--color-background, #faf6ef);
+    color: var(--color-foreground, #222);
+    transform: translateX(100%);
+    transition: transform 0.3s ease, overlay 0.3s allow-discrete, display 0.3s allow-discrete;
+  }
+  .kl-size-guide__dialog[open] {
+    transform: translateX(0);
+  }
+  @starting-style {
+    .kl-size-guide__dialog[open] {
+      transform: translateX(100%);
+    }
+  }
+  .kl-size-guide__dialog::backdrop {
+    background: rgb(0 0 0 / 0.4);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .kl-size-guide__dialog {
+      transition: none;
+    }
+  }
+  .kl-size-guide__panel {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    height: 100%;
+    overflow-y: auto;
+    box-sizing: border-box;
+  }
+  .kl-size-guide__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+  .kl-size-guide__title {
+    margin: 0;
+    font-size: 1.4rem;
+  }
+  .kl-size-guide__close {
+    background: none;
+    border: 0;
+    color: inherit;
+    padding: 0.5rem;
+    cursor: pointer;
+  }
+  .kl-size-guide__units {
+    display: inline-flex;
+    align-self: flex-start;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    padding: 3px;
+  }
+  .kl-size-guide__units button {
+    background: none;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    padding: 0.35rem 1rem;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .kl-size-guide__units button[aria-pressed='true'] {
+    background: var(--color-foreground, #222);
+    color: var(--color-background, #faf6ef);
+  }
+  .kl-size-guide__table-wrap {
+    overflow-x: auto;
+  }
+  .kl-size-guide__table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+  .kl-size-guide__table th,
+  .kl-size-guide__table td {
+    padding: 0.6rem 0.5rem;
+    text-align: center;
+    border-bottom: 1px solid rgb(0 0 0 / 0.1);
+  }
+  .kl-size-guide__table thead th {
+    font-weight: 600;
+    border-bottom-width: 2px;
+  }
+  .kl-size-guide__table tbody th {
+    text-align: left;
+    font-weight: 600;
+  }
+  .kl-size-guide__note {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.8;
+  }
+  .kl-size-guide__empty {
+    padding: 0.75rem;
+    border: 1px dashed currentColor;
+    font-size: 0.85rem;
+  }
+{% endstylesheet %}
+
+{% javascript %}
+  if (!customElements.get('kl-size-guide')) {
+    class KlSizeGuide extends HTMLElement {
+      connectedCallback() {
+        this.dialog = this.querySelector('dialog');
+        this.trigger = this.querySelector('.kl-size-guide__trigger');
+        if (!this.dialog || !this.trigger) return;
+
+        // Move the dialog to <body> so a parent's transform or overflow
+        // can't clip the slide-out panel.
+        document.body.appendChild(this.dialog);
+
+        this.trigger.addEventListener('click', () => this.dialog.showModal());
+        this.dialog.querySelector('[data-close]').addEventListener('click', () => this.dialog.close());
+        this.dialog.addEventListener('click', (event) => {
+          if (event.target === this.dialog) this.dialog.close();
+        });
+        this.dialog.addEventListener('close', () => this.trigger.focus());
+
+        this.unitButtons = this.dialog.querySelectorAll('[data-unit]');
+        this.unitButtons.forEach((button) => {
+          button.addEventListener('click', () => this.setUnit(button.dataset.unit));
+        });
+
+        const saved = window.localStorage?.getItem('kl-size-unit');
+        this.setUnit(saved || this.dataset.defaultUnit || 'cm');
+      }
+
+      disconnectedCallback() {
+        // The dialog was moved to <body>; remove it with its block.
+        this.dialog?.remove();
+      }
+
+      setUnit(unit) {
+        this.unitButtons.forEach((button) => {
+          button.setAttribute('aria-pressed', String(button.dataset.unit === unit));
+        });
+        this.dialog.querySelectorAll('td[data-cm]').forEach((cell) => {
+          cell.textContent = unit === 'in' ? KlSizeGuide.toInches(cell.dataset.cm) : cell.dataset.cm;
+        });
+        try {
+          window.localStorage?.setItem('kl-size-unit', unit);
+        } catch (e) {}
+      }
+
+      // Converts "86" or a range like "86-91" from cm to inches, to the nearest half inch.
+      static toInches(text) {
+        return text.replace(/\d+(\.\d+)?/g, (n) => {
+          const inches = Math.round((parseFloat(n) / 2.54) * 2) / 2;
+          return String(inches);
+        });
+      }
+    }
+    customElements.define('kl-size-guide', KlSizeGuide);
+  }
+{% endjavascript %}
+
+{% schema %}
+{
+  "name": "Size guide",
+  "tag": null,
+  "settings": [
+    {
+      "type": "text",
+      "id": "link_text",
+      "label": "Link text",
+      "default": "Size guide"
+    },
+    {
+      "type": "metaobject",
+      "id": "fallback_chart",
+      "label": "Fallback chart",
+      "metaobject_type": "size_chart",
+      "info": "Used when neither the product nor its collection has a Size chart metafield."
+    },
+    {
+      "type": "select",
+      "id": "default_unit",
+      "label": "Default unit",
+      "options": [
+        { "value": "cm", "label": "cm" },
+        { "value": "in", "label": "inches" }
+      ],
+      "default": "cm"
+    },
+    {
+      "type": "page",
+      "id": "page",
+      "label": "Full size guide page"
+    },
+    {
+      "type": "text",
+      "id": "page_link_text",
+      "label": "Page link text",
+      "default": "See the full size guide"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Size guide"
+    }
+  ]
+}
+{% endschema %}

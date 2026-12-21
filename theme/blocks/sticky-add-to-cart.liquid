@@ -1,0 +1,149 @@
+{%- comment -%}
+  Sticky add-to-cart bar (phones)
+  Slides up from the bottom once the theme's own Add to cart button scrolls
+  out of view. Tapping it presses the theme's button, so the variant the
+  shopper picked and the theme's cart drawer both work as normal.
+{%- endcomment -%}
+
+{%- assign p = closest.product | default: product -%}
+
+{%- if p != blank -%}
+  <kl-sticky-atc class="kl-sticky-atc" aria-hidden="true" {{ block.shopify_attributes }}>
+    <div class="kl-sticky-atc__info">
+      <span class="kl-sticky-atc__title">{{ p.title }}</span>
+      <span class="kl-sticky-atc__price" data-price>{{ p.selected_or_first_available_variant.price | money }}</span>
+    </div>
+    <button type="button" class="kl-sticky-atc__button" tabindex="-1">
+      {{ block.settings.button_text }}
+    </button>
+  </kl-sticky-atc>
+{%- endif -%}
+
+{% stylesheet %}
+  .kl-sticky-atc {
+    display: none;
+  }
+  @media (max-width: 749px) {
+    .kl-sticky-atc {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
+      background: var(--color-background, #faf6ef);
+      box-shadow: 0 -4px 18px rgb(0 0 0 / 0.12);
+      transform: translateY(110%);
+      transition: transform 0.3s ease;
+    }
+    .kl-sticky-atc.is-visible {
+      transform: translateY(0);
+    }
+  }
+  .kl-sticky-atc__info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .kl-sticky-atc__title {
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .kl-sticky-atc__price {
+    font-size: 0.9rem;
+    opacity: 0.8;
+  }
+  .kl-sticky-atc__button {
+    flex-shrink: 0;
+    padding: 0.8rem 1.4rem;
+    border: 0;
+    border-radius: 999px;
+    background: #2f3a6b;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .kl-sticky-atc__button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .kl-sticky-atc { transition: none; }
+  }
+{% endstylesheet %}
+
+{% javascript %}
+  if (!customElements.get('kl-sticky-atc')) {
+    class KlStickyAtc extends HTMLElement {
+      connectedCallback() {
+        this.button = this.querySelector('.kl-sticky-atc__button');
+        this.price = this.querySelector('[data-price]');
+        this.form = document.querySelector('form[action*="/cart/add"]:not([id*="installment"])');
+        this.target = this.form?.querySelector('[type="submit"], button[name="add"]');
+        if (!this.target) return;
+
+        this.button.addEventListener('click', () => {
+          if (this.target.disabled) return;
+          this.target.click();
+        });
+
+        this.observer = new IntersectionObserver(([entry]) => {
+          const show = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+          this.classList.toggle('is-visible', show);
+          this.setAttribute('aria-hidden', String(!show));
+          this.button.tabIndex = show ? 0 : -1;
+        });
+        this.observer.observe(this.target);
+
+        // Keep the price and sold-out state in step with the theme's button.
+        this.sync = () => {
+          this.button.disabled = this.target.disabled;
+          const themePrice = document.querySelector('product-price [ref="priceContainer"], .price__current, [data-product-price]');
+          if (themePrice?.textContent.trim()) this.price.textContent = themePrice.textContent.trim();
+        };
+        this.mutations = new MutationObserver(this.sync);
+        this.mutations.observe(this.form, { subtree: true, attributes: true, attributeFilter: ['disabled'] });
+        document.addEventListener('variant:update', this.sync);
+        this.sync();
+      }
+
+      disconnectedCallback() {
+        this.observer?.disconnect();
+        this.mutations?.disconnect();
+        document.removeEventListener('variant:update', this.sync);
+      }
+    }
+    customElements.define('kl-sticky-atc', KlStickyAtc);
+  }
+{% endjavascript %}
+
+{% schema %}
+{
+  "name": "Sticky add to cart",
+  "tag": null,
+  "settings": [
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "Add to cart"
+    },
+    {
+      "type": "paragraph",
+      "content": "Shows on phones only, once the main Add to cart button scrolls off screen."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Sticky add to cart"
+    }
+  ]
+}
+{% endschema %}
