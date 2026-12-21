@@ -10,12 +10,12 @@
 -%}
 
 <section
-  class="nk-weaver nk-weaver--image-{{ image_side }} color-{{ section.settings.color_scheme }}"
+  class="nk-weaver nk-weaver--image-{{ image_side }}"
   id="nk-weaver-{{ section.id }}"
   aria-labelledby="nk-weaver-heading-{{ section.id }}"
-  style="--nk-pad-top: {{ section.settings.padding_top }}px; --nk-pad-bottom: {{ section.settings.padding_bottom }}px;"
+  style="--nk-pad-top: {{ section.settings.padding_top }}px; --nk-pad-bottom: {{ section.settings.padding_bottom }}px; --nk-weaver-bg: {{ section.settings.background_color }}; --nk-weaver-fg: {{ section.settings.text_color }};"
 >
-  <div class="nk-weaver__inner page-width">
+  <div class="nk-weaver__inner">
     <div class="nk-weaver__media">
       {%- if section.settings.image != blank -%}
         {{
@@ -85,8 +85,14 @@
   .nk-weaver {
     padding-top: var(--nk-pad-top, 48px);
     padding-bottom: var(--nk-pad-bottom, 48px);
+    background-color: var(--nk-weaver-bg, #f6e3c2);
+    color: var(--nk-weaver-fg, #222222);
   }
   .nk-weaver__inner {
+    max-width: var(--page-width, 1200px);
+    margin-inline: auto;
+    padding-inline: var(--page-margin, 20px);
+    box-sizing: border-box;
     display: grid;
     gap: 2rem;
     align-items: center;
@@ -252,10 +258,16 @@
       "content": "Layout"
     },
     {
-      "type": "color_scheme",
-      "id": "color_scheme",
-      "label": "Colour scheme",
-      "default": "scheme-1"
+      "type": "color",
+      "id": "background_color",
+      "label": "Background colour",
+      "default": "#F6E3C2"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text colour",
+      "default": "#222222"
     },
     {
       "type": "range",
