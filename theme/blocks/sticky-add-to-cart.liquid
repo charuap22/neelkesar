@@ -8,23 +8,23 @@
 {%- assign p = closest.product | default: product -%}
 
 {%- if p != blank -%}
-  <kl-sticky-atc class="kl-sticky-atc" aria-hidden="true" {{ block.shopify_attributes }}>
-    <div class="kl-sticky-atc__info">
-      <span class="kl-sticky-atc__title">{{ p.title }}</span>
-      <span class="kl-sticky-atc__price" data-price>{{ p.selected_or_first_available_variant.price | money }}</span>
+  <nk-sticky-atc class="nk-sticky-atc" aria-hidden="true" {{ block.shopify_attributes }}>
+    <div class="nk-sticky-atc__info">
+      <span class="nk-sticky-atc__title">{{ p.title }}</span>
+      <span class="nk-sticky-atc__price" data-price>{{ p.selected_or_first_available_variant.price | money }}</span>
     </div>
-    <button type="button" class="kl-sticky-atc__button" tabindex="-1">
+    <button type="button" class="nk-sticky-atc__button" tabindex="-1">
       {{ block.settings.button_text }}
     </button>
-  </kl-sticky-atc>
+  </nk-sticky-atc>
 {%- endif -%}
 
 {% stylesheet %}
-  .kl-sticky-atc {
+  .nk-sticky-atc {
     display: none;
   }
   @media (max-width: 749px) {
-    .kl-sticky-atc {
+    .nk-sticky-atc {
       position: fixed;
       left: 0;
       right: 0;
@@ -40,26 +40,26 @@
       transform: translateY(110%);
       transition: transform 0.3s ease;
     }
-    .kl-sticky-atc.is-visible {
+    .nk-sticky-atc.is-visible {
       transform: translateY(0);
     }
   }
-  .kl-sticky-atc__info {
+  .nk-sticky-atc__info {
     display: flex;
     flex-direction: column;
     min-width: 0;
   }
-  .kl-sticky-atc__title {
+  .nk-sticky-atc__title {
     font-weight: 600;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
   }
-  .kl-sticky-atc__price {
+  .nk-sticky-atc__price {
     font-size: 0.9rem;
     opacity: 0.8;
   }
-  .kl-sticky-atc__button {
+  .nk-sticky-atc__button {
     flex-shrink: 0;
     padding: 0.8rem 1.4rem;
     border: 0;
@@ -70,20 +70,20 @@
     font-weight: 600;
     cursor: pointer;
   }
-  .kl-sticky-atc__button:disabled {
+  .nk-sticky-atc__button:disabled {
     opacity: 0.5;
     cursor: not-allowed;
   }
   @media (prefers-reduced-motion: reduce) {
-    .kl-sticky-atc { transition: none; }
+    .nk-sticky-atc { transition: none; }
   }
 {% endstylesheet %}
 
 {% javascript %}
-  if (!customElements.get('kl-sticky-atc')) {
-    class KlStickyAtc extends HTMLElement {
+  if (!customElements.get('nk-sticky-atc')) {
+    class NkStickyAtc extends HTMLElement {
       connectedCallback() {
-        this.button = this.querySelector('.kl-sticky-atc__button');
+        this.button = this.querySelector('.nk-sticky-atc__button');
         this.price = this.querySelector('[data-price]');
         this.form = document.querySelector('form[action*="/cart/add"]:not([id*="installment"])');
         this.target = this.form?.querySelector('[type="submit"], button[name="add"]');
@@ -120,7 +120,7 @@
         document.removeEventListener('variant:update', this.sync);
       }
     }
-    customElements.define('kl-sticky-atc', KlStickyAtc);
+    customElements.define('nk-sticky-atc', NkStickyAtc);
   }
 {% endjavascript %}
 

@@ -1,12 +1,12 @@
-# Kesar Loom: setup guide
+# Neelkesar: setup guide
 
 Follow this in order. Steps marked **(you)** need your own Shopify login.
 
 ## 0. Before you start (you)
 
-1. Search "Kesar Loom" on Google and Instagram. If a real brand uses it, switch to **Saanjh Weaves** (find and replace the name in `content/`, `data/build_products.py` and this guide, then rerun the CSV script).
+1. Name check: on 21 Dec 2026, "Kesar Loom" and "Saanjh Weaves" were too close to real brands, so the store is **Neelkesar** ("neel" is indigo, "kesar" is saffron: the brand colours). A web search found no brand by that name. Search "neelkesar" on Instagram once more before you go live. Backups if needed: **Satluj Loom** or **Pind Loom**.
 2. Make a free Shopify Partner account.
-3. In the Dev Dashboard: **Stores → Create store → Dev**. Name it `kesar-loom-demo`. The myshopify.com address can't be changed later.
+3. In the Dev Dashboard: **Stores → Create store → Dev**. Name it `neelkesar-demo`. The myshopify.com address can't be changed later.
 4. Set a simple store password (Online Store → Preferences). You'll share it with clients.
 
 ## 1. Theme: Horizon
@@ -39,7 +39,7 @@ Sale price and badges: saffron `#D9962B`.
 
 **Cart.** Cart type **drawer**. Turn on cart notes.
 
-**Logo.** In Canva: "Kesar Loom" in your heading font, indigo, with a small loom or thread mark in saffron. Export a transparent PNG at 600 px wide plus a square favicon at 512 px.
+**Logo.** In Canva: "Neelkesar" in your heading font, indigo, with a small loom or thread mark in saffron. Export a transparent PNG at 600 px wide plus a square favicon at 512 px.
 
 **Footer line.** Add this text in the footer: *Demo store built by Charu, not a real shop.*
 
@@ -56,7 +56,7 @@ npm install -g @shopify/cli
 ```
 
 ```bash
-mkdir ~/Documents/Projects/kesar-loom/horizon && cd ~/Documents/Projects/kesar-loom/horizon && shopify theme pull --store kesar-loom-demo
+mkdir ~/Documents/Projects/neelkesar/horizon && cd ~/Documents/Projects/neelkesar/horizon && shopify theme pull --store neelkesar-demo
 ```
 
 Then copy the files from `theme/` in this folder into the matching folders of the pulled theme:
@@ -68,7 +68,7 @@ Then copy the files from `theme/` in this folder into the matching folders of th
 | `theme/blocks/size-guide.liquid` | `blocks/` |
 | `theme/blocks/sticky-add-to-cart.liquid` | `blocks/` |
 | `theme/snippets/free-shipping-bar.liquid` | `snippets/` |
-| `theme/assets/kl-free-shipping-bar.css` and `.js` | `assets/` |
+| `theme/assets/nk-free-shipping-bar.css` and `.js` | `assets/` |
 
 Two small edits in Horizon's own files:
 
@@ -84,7 +84,7 @@ Two small edits in Horizon's own files:
 Preview while you work:
 
 ```bash
-shopify theme dev --store kesar-loom-demo
+shopify theme dev --store neelkesar-demo
 ```
 
 When it looks right:

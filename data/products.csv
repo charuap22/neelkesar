@@ -1,80 +1,80 @@
 Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Variant Weight Unit,Image Src,Image Position,Image Alt Text,Gift Card,SEO Title,SEO Description,Fabric (product.metafields.custom.fabric),Care (product.metafields.custom.care),Status
 indigo-dabu-straight-kurta,Indigo Dabu Straight Kurta,"<p>A straight kurta in soft handloom cotton, block-printed by hand with dabu, a mud-resist technique, then dipped in natural indigo. The print is a little different on every piece. Three-quarter sleeves, side slits and a round neck with a short placket. Easy to wear to work, easier still on a slow Sunday.</p>
-<p><strong>Fabric:</strong> Cotton</p>",Kesar Loom,Women's Kurta,"Women, Kurta, Dabu print, Handloom, Natural dye, Bestseller, Colour_Indigo",TRUE,Color,Indigo,Size,XS,KL-IDSK-INDIGO-XS,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,FALSE,Indigo Dabu Straight Kurta | Kesar Loom,"A straight kurta in soft handloom cotton, block-printed by hand with dabu, a mud-resist technique, then dipped in natural indigo.",Cotton,"Hand wash cold or gentle machine wash, inside out. Dry in shade. Iron warm.",active
-indigo-dabu-straight-kurta,,,,,,,,Indigo,,S,KL-IDSK-INDIGO-S,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,,,,,,
-indigo-dabu-straight-kurta,,,,,,,,Indigo,,M,KL-IDSK-INDIGO-M,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,,,,,,
-indigo-dabu-straight-kurta,,,,,,,,Indigo,,L,KL-IDSK-INDIGO-L,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,,,,,,
-indigo-dabu-straight-kurta,,,,,,,,Indigo,,XL,KL-IDSK-INDIGO-XL,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,,,,,,
-indigo-dabu-straight-kurta,,,,,,,,Indigo,,XXL,KL-IDSK-INDIGO-XXL,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,,,,,,
+<p><strong>Fabric:</strong> Cotton</p>",Neelkesar,Women's Kurta,"Women, Kurta, Dabu print, Handloom, Natural dye, Bestseller, Colour_Indigo",TRUE,Color,Indigo,Size,XS,NK-IDSK-INDIGO-XS,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,FALSE,Indigo Dabu Straight Kurta | Neelkesar,"A straight kurta in soft handloom cotton, block-printed by hand with dabu, a mud-resist technique, then dipped in natural indigo.",Cotton,"Hand wash cold or gentle machine wash, inside out. Dry in shade. Iron warm.",active
+indigo-dabu-straight-kurta,,,,,,,,Indigo,,S,NK-IDSK-INDIGO-S,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,,,,,,
+indigo-dabu-straight-kurta,,,,,,,,Indigo,,M,NK-IDSK-INDIGO-M,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,,,,,,
+indigo-dabu-straight-kurta,,,,,,,,Indigo,,L,NK-IDSK-INDIGO-L,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,,,,,,
+indigo-dabu-straight-kurta,,,,,,,,Indigo,,XL,NK-IDSK-INDIGO-XL,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,,,,,,
+indigo-dabu-straight-kurta,,,,,,,,Indigo,,XXL,NK-IDSK-INDIGO-XXL,300,shopify,12,deny,manual,2450.00,,TRUE,TRUE,g,,,,,,,,,
 saffron-khadi-a-line-kurta,Saffron Khadi A-line Kurta,"<p>Hand-spun, handwoven khadi cut into a flared A-line that moves as you walk. The slub in the weave is the mark of the spinning wheel, not a flaw. Breathes in summer and layers well in winter. Mandarin collar, wooden buttons and two side pockets, because a kurta should have pockets.</p>
-<p><strong>Fabric:</strong> Khadi</p>",Kesar Loom,Women's Kurta,"Women, Kurta, Khadi, Handloom, Bestseller, Colour_Saffron, Colour_Ivory",TRUE,Color,Saffron,Size,XS,KL-SKALK-SAFFRON-XS,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,FALSE,Saffron Khadi A-line Kurta | Kesar Loom,"Hand-spun, handwoven khadi cut into a flared A-line that moves as you walk.",Khadi,"Hand wash cold or gentle machine wash, inside out. Dry in shade. Iron warm.",active
-saffron-khadi-a-line-kurta,,,,,,,,Saffron,,S,KL-SKALK-SAFFRON-S,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
-saffron-khadi-a-line-kurta,,,,,,,,Saffron,,M,KL-SKALK-SAFFRON-M,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
-saffron-khadi-a-line-kurta,,,,,,,,Saffron,,L,KL-SKALK-SAFFRON-L,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
-saffron-khadi-a-line-kurta,,,,,,,,Saffron,,XL,KL-SKALK-SAFFRON-XL,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
-saffron-khadi-a-line-kurta,,,,,,,,Saffron,,XXL,KL-SKALK-SAFFRON-XXL,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
-saffron-khadi-a-line-kurta,,,,,,,,Ivory,,XS,KL-SKALK-IVORY-XS,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
-saffron-khadi-a-line-kurta,,,,,,,,Ivory,,S,KL-SKALK-IVORY-S,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
-saffron-khadi-a-line-kurta,,,,,,,,Ivory,,M,KL-SKALK-IVORY-M,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
-saffron-khadi-a-line-kurta,,,,,,,,Ivory,,L,KL-SKALK-IVORY-L,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
-saffron-khadi-a-line-kurta,,,,,,,,Ivory,,XL,KL-SKALK-IVORY-XL,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
-saffron-khadi-a-line-kurta,,,,,,,,Ivory,,XXL,KL-SKALK-IVORY-XXL,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
+<p><strong>Fabric:</strong> Khadi</p>",Neelkesar,Women's Kurta,"Women, Kurta, Khadi, Handloom, Bestseller, Colour_Saffron, Colour_Ivory",TRUE,Color,Saffron,Size,XS,NK-SKALK-SAFFRON-XS,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,FALSE,Saffron Khadi A-line Kurta | Neelkesar,"Hand-spun, handwoven khadi cut into a flared A-line that moves as you walk.",Khadi,"Hand wash cold or gentle machine wash, inside out. Dry in shade. Iron warm.",active
+saffron-khadi-a-line-kurta,,,,,,,,Saffron,,S,NK-SKALK-SAFFRON-S,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
+saffron-khadi-a-line-kurta,,,,,,,,Saffron,,M,NK-SKALK-SAFFRON-M,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
+saffron-khadi-a-line-kurta,,,,,,,,Saffron,,L,NK-SKALK-SAFFRON-L,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
+saffron-khadi-a-line-kurta,,,,,,,,Saffron,,XL,NK-SKALK-SAFFRON-XL,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
+saffron-khadi-a-line-kurta,,,,,,,,Saffron,,XXL,NK-SKALK-SAFFRON-XXL,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
+saffron-khadi-a-line-kurta,,,,,,,,Ivory,,XS,NK-SKALK-IVORY-XS,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
+saffron-khadi-a-line-kurta,,,,,,,,Ivory,,S,NK-SKALK-IVORY-S,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
+saffron-khadi-a-line-kurta,,,,,,,,Ivory,,M,NK-SKALK-IVORY-M,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
+saffron-khadi-a-line-kurta,,,,,,,,Ivory,,L,NK-SKALK-IVORY-L,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
+saffron-khadi-a-line-kurta,,,,,,,,Ivory,,XL,NK-SKALK-IVORY-XL,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
+saffron-khadi-a-line-kurta,,,,,,,,Ivory,,XXL,NK-SKALK-IVORY-XXL,320,shopify,12,deny,manual,2150.00,,TRUE,TRUE,g,,,,,,,,,
 ivory-chanderi-kurta-zari-border,Ivory Chanderi Kurta with Zari Border,"<p>Light, sheer Chanderi woven with a fine gold zari border at the hem and sleeves. Comes with a soft cotton lining so it sits well and isn't see-through. Made for festive evenings and family functions, light enough to wear all day. Pairs with our Kota Doria dupatta in saffron.</p>
-<p><strong>Fabric:</strong> Chanderi</p>",Kesar Loom,Women's Kurta,"Women, Kurta, Chanderi, Handloom, Festive, Gift, Colour_Ivory",TRUE,Color,Ivory,Size,XS,KL-ICKZB-IVORY-XS,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,FALSE,Ivory Chanderi Kurta with Zari Border | Kesar Loom,"Light, sheer Chanderi woven with a fine gold zari border at the hem and sleeves.",Chanderi,"Dry clean the first time, then hand wash cold. Dry flat in shade. Iron low on the reverse.",active
-ivory-chanderi-kurta-zari-border,,,,,,,,Ivory,,S,KL-ICKZB-IVORY-S,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,,,,,,
-ivory-chanderi-kurta-zari-border,,,,,,,,Ivory,,M,KL-ICKZB-IVORY-M,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,,,,,,
-ivory-chanderi-kurta-zari-border,,,,,,,,Ivory,,L,KL-ICKZB-IVORY-L,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,,,,,,
-ivory-chanderi-kurta-zari-border,,,,,,,,Ivory,,XL,KL-ICKZB-IVORY-XL,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,,,,,,
-ivory-chanderi-kurta-zari-border,,,,,,,,Ivory,,XXL,KL-ICKZB-IVORY-XXL,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,,,,,,
+<p><strong>Fabric:</strong> Chanderi</p>",Neelkesar,Women's Kurta,"Women, Kurta, Chanderi, Handloom, Festive, Gift, Colour_Ivory",TRUE,Color,Ivory,Size,XS,NK-ICKZB-IVORY-XS,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,FALSE,Ivory Chanderi Kurta with Zari Border | Neelkesar,"Light, sheer Chanderi woven with a fine gold zari border at the hem and sleeves.",Chanderi,"Dry clean the first time, then hand wash cold. Dry flat in shade. Iron low on the reverse.",active
+ivory-chanderi-kurta-zari-border,,,,,,,,Ivory,,S,NK-ICKZB-IVORY-S,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,,,,,,
+ivory-chanderi-kurta-zari-border,,,,,,,,Ivory,,M,NK-ICKZB-IVORY-M,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,,,,,,
+ivory-chanderi-kurta-zari-border,,,,,,,,Ivory,,L,NK-ICKZB-IVORY-L,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,,,,,,
+ivory-chanderi-kurta-zari-border,,,,,,,,Ivory,,XL,NK-ICKZB-IVORY-XL,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,,,,,,
+ivory-chanderi-kurta-zari-border,,,,,,,,Ivory,,XXL,NK-ICKZB-IVORY-XXL,260,shopify,12,deny,manual,3200.00,,TRUE,TRUE,g,,,,,,,,,
 rust-mangalgiri-cotton-kurta,Rust Mangalgiri Cotton Kurta,"<p>Crisp Mangalgiri cotton with its signature woven nizam border, in a relaxed straight cut. The fabric softens with every wash and keeps its shape. Full sleeves you can roll up, a V-neck and side slits. Our most everyday kurta, in three colours that go with almost everything.</p>
-<p><strong>Fabric:</strong> Mangalgiri cotton</p>",Kesar Loom,Women's Kurta,"Women, Kurta, Mangalgiri, Handloom, Colour_Rust, Colour_Indigo, Colour_Olive",TRUE,Color,Rust,Size,XS,KL-RMCK-RUST-XS,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,FALSE,Rust Mangalgiri Cotton Kurta | Kesar Loom,"Crisp Mangalgiri cotton with its signature woven nizam border, in a relaxed straight cut.",Mangalgiri cotton,"Hand wash cold or gentle machine wash, inside out. Dry in shade. Iron warm.",active
-rust-mangalgiri-cotton-kurta,,,,,,,,Rust,,S,KL-RMCK-RUST-S,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Rust,,M,KL-RMCK-RUST-M,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Rust,,L,KL-RMCK-RUST-L,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Rust,,XL,KL-RMCK-RUST-XL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Rust,,XXL,KL-RMCK-RUST-XXL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,XS,KL-RMCK-INDIGO-XS,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,S,KL-RMCK-INDIGO-S,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,M,KL-RMCK-INDIGO-M,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,L,KL-RMCK-INDIGO-L,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,XL,KL-RMCK-INDIGO-XL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,XXL,KL-RMCK-INDIGO-XXL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,XS,KL-RMCK-OLIVE-XS,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,S,KL-RMCK-OLIVE-S,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,M,KL-RMCK-OLIVE-M,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,L,KL-RMCK-OLIVE-L,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,XL,KL-RMCK-OLIVE-XL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
-rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,XXL,KL-RMCK-OLIVE-XXL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+<p><strong>Fabric:</strong> Mangalgiri cotton</p>",Neelkesar,Women's Kurta,"Women, Kurta, Mangalgiri, Handloom, Colour_Rust, Colour_Indigo, Colour_Olive",TRUE,Color,Rust,Size,XS,NK-RMCK-RUST-XS,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,FALSE,Rust Mangalgiri Cotton Kurta | Neelkesar,"Crisp Mangalgiri cotton with its signature woven nizam border, in a relaxed straight cut.",Mangalgiri cotton,"Hand wash cold or gentle machine wash, inside out. Dry in shade. Iron warm.",active
+rust-mangalgiri-cotton-kurta,,,,,,,,Rust,,S,NK-RMCK-RUST-S,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Rust,,M,NK-RMCK-RUST-M,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Rust,,L,NK-RMCK-RUST-L,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Rust,,XL,NK-RMCK-RUST-XL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Rust,,XXL,NK-RMCK-RUST-XXL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,XS,NK-RMCK-INDIGO-XS,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,S,NK-RMCK-INDIGO-S,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,M,NK-RMCK-INDIGO-M,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,L,NK-RMCK-INDIGO-L,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,XL,NK-RMCK-INDIGO-XL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Indigo,,XXL,NK-RMCK-INDIGO-XXL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,XS,NK-RMCK-OLIVE-XS,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,S,NK-RMCK-OLIVE-S,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,M,NK-RMCK-OLIVE-M,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,L,NK-RMCK-OLIVE-L,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,XL,NK-RMCK-OLIVE-XL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
+rust-mangalgiri-cotton-kurta,,,,,,,,Olive,,XXL,NK-RMCK-OLIVE-XXL,300,shopify,12,deny,manual,1950.00,,TRUE,TRUE,g,,,,,,,,,
 charcoal-khadi-kurta,Charcoal Khadi Kurta,"<p>A classic men's kurta in handwoven charcoal khadi, with a band collar, a half placket and horn-look buttons. Mid-thigh length, so it works over jeans as well as pyjamas. The texture of hand-spun yarn gives it depth that mill cotton can't match. Gets softer and better with age.</p>
-<p><strong>Fabric:</strong> Khadi</p>",Kesar Loom,Men's Kurta,"Men, Kurta, Khadi, Handloom, Bestseller, Colour_Charcoal",TRUE,Color,Charcoal,Size,S,KL-CKK-CHARCOAL-S,380,shopify,12,deny,manual,2300.00,,TRUE,TRUE,g,,,,FALSE,Charcoal Khadi Kurta | Kesar Loom,"A classic men's kurta in handwoven charcoal khadi, with a band collar, a half placket and horn-look buttons.",Khadi,"Hand wash cold or gentle machine wash, inside out. Dry in shade. Iron warm.",active
-charcoal-khadi-kurta,,,,,,,,Charcoal,,M,KL-CKK-CHARCOAL-M,380,shopify,12,deny,manual,2300.00,,TRUE,TRUE,g,,,,,,,,,
-charcoal-khadi-kurta,,,,,,,,Charcoal,,L,KL-CKK-CHARCOAL-L,380,shopify,12,deny,manual,2300.00,,TRUE,TRUE,g,,,,,,,,,
-charcoal-khadi-kurta,,,,,,,,Charcoal,,XL,KL-CKK-CHARCOAL-XL,380,shopify,12,deny,manual,2300.00,,TRUE,TRUE,g,,,,,,,,,
-charcoal-khadi-kurta,,,,,,,,Charcoal,,XXL,KL-CKK-CHARCOAL-XXL,380,shopify,12,deny,manual,2300.00,,TRUE,TRUE,g,,,,,,,,,
+<p><strong>Fabric:</strong> Khadi</p>",Neelkesar,Men's Kurta,"Men, Kurta, Khadi, Handloom, Bestseller, Colour_Charcoal",TRUE,Color,Charcoal,Size,S,NK-CKK-CHARCOAL-S,380,shopify,12,deny,manual,2300.00,,TRUE,TRUE,g,,,,FALSE,Charcoal Khadi Kurta | Neelkesar,"A classic men's kurta in handwoven charcoal khadi, with a band collar, a half placket and horn-look buttons.",Khadi,"Hand wash cold or gentle machine wash, inside out. Dry in shade. Iron warm.",active
+charcoal-khadi-kurta,,,,,,,,Charcoal,,M,NK-CKK-CHARCOAL-M,380,shopify,12,deny,manual,2300.00,,TRUE,TRUE,g,,,,,,,,,
+charcoal-khadi-kurta,,,,,,,,Charcoal,,L,NK-CKK-CHARCOAL-L,380,shopify,12,deny,manual,2300.00,,TRUE,TRUE,g,,,,,,,,,
+charcoal-khadi-kurta,,,,,,,,Charcoal,,XL,NK-CKK-CHARCOAL-XL,380,shopify,12,deny,manual,2300.00,,TRUE,TRUE,g,,,,,,,,,
+charcoal-khadi-kurta,,,,,,,,Charcoal,,XXL,NK-CKK-CHARCOAL-XXL,380,shopify,12,deny,manual,2300.00,,TRUE,TRUE,g,,,,,,,,,
 off-white-jamdani-short-kurta,Off-white Jamdani Short Kurta,"<p>A short kurta in off-white cotton with small jamdani motifs woven into the cloth on the loom, thread by thread, not printed. Hip length with a straight hem and a mandarin collar. Smart enough for a wedding lunch, relaxed enough for a weekend. Wear it with trousers or straight over chinos.</p>
-<p><strong>Fabric:</strong> Jamdani cotton</p>",Kesar Loom,Men's Kurta,"Men, Kurta, Jamdani, Handloom, Festive, Colour_Off-white",TRUE,Color,Off-white,Size,S,KL-OWJSK-OFF-WHITE-S,330,shopify,12,deny,manual,2650.00,,TRUE,TRUE,g,,,,FALSE,Off-white Jamdani Short Kurta | Kesar Loom,"A short kurta in off-white cotton with small jamdani motifs woven into the cloth on the loom, thread by thread, not printed.",Jamdani cotton,"Dry clean the first time, then hand wash cold. Dry flat in shade. Iron low on the reverse.",active
-off-white-jamdani-short-kurta,,,,,,,,Off-white,,M,KL-OWJSK-OFF-WHITE-M,330,shopify,12,deny,manual,2650.00,,TRUE,TRUE,g,,,,,,,,,
-off-white-jamdani-short-kurta,,,,,,,,Off-white,,L,KL-OWJSK-OFF-WHITE-L,330,shopify,12,deny,manual,2650.00,,TRUE,TRUE,g,,,,,,,,,
-off-white-jamdani-short-kurta,,,,,,,,Off-white,,XL,KL-OWJSK-OFF-WHITE-XL,330,shopify,12,deny,manual,2650.00,,TRUE,TRUE,g,,,,,,,,,
-off-white-jamdani-short-kurta,,,,,,,,Off-white,,XXL,KL-OWJSK-OFF-WHITE-XXL,330,shopify,12,deny,manual,2650.00,,TRUE,TRUE,g,,,,,,,,,
+<p><strong>Fabric:</strong> Jamdani cotton</p>",Neelkesar,Men's Kurta,"Men, Kurta, Jamdani, Handloom, Festive, Colour_Off-white",TRUE,Color,Off-white,Size,S,NK-OWJSK-OFF-WHITE-S,330,shopify,12,deny,manual,2650.00,,TRUE,TRUE,g,,,,FALSE,Off-white Jamdani Short Kurta | Neelkesar,"A short kurta in off-white cotton with small jamdani motifs woven into the cloth on the loom, thread by thread, not printed.",Jamdani cotton,"Dry clean the first time, then hand wash cold. Dry flat in shade. Iron low on the reverse.",active
+off-white-jamdani-short-kurta,,,,,,,,Off-white,,M,NK-OWJSK-OFF-WHITE-M,330,shopify,12,deny,manual,2650.00,,TRUE,TRUE,g,,,,,,,,,
+off-white-jamdani-short-kurta,,,,,,,,Off-white,,L,NK-OWJSK-OFF-WHITE-L,330,shopify,12,deny,manual,2650.00,,TRUE,TRUE,g,,,,,,,,,
+off-white-jamdani-short-kurta,,,,,,,,Off-white,,XL,NK-OWJSK-OFF-WHITE-XL,330,shopify,12,deny,manual,2650.00,,TRUE,TRUE,g,,,,,,,,,
+off-white-jamdani-short-kurta,,,,,,,,Off-white,,XXL,NK-OWJSK-OFF-WHITE-XXL,330,shopify,12,deny,manual,2650.00,,TRUE,TRUE,g,,,,,,,,,
 phulkari-style-cotton-dupatta,Phulkari-style Cotton Dupatta,"<p>A soft cotton dupatta with Phulkari-style floral embroidery along both ends, the flower-work Punjab is known for. Each one is stitched by hand over several days. Lightweight and 2.3 metres long, so it drapes well over a plain kurta and turns it into an outfit.</p>
-<p><strong>Fabric:</strong> Cotton</p>",Kesar Loom,Dupatta,"Women, Dupatta, Phulkari, Embroidered, Gift, Bestseller, Colour_Saffron, Colour_Indigo, Colour_Rose",TRUE,Color,Saffron,,,KL-PSCD-SAFFRON,220,shopify,12,deny,manual,1450.00,,TRUE,TRUE,g,,,,FALSE,Phulkari-style Cotton Dupatta | Kesar Loom,"A soft cotton dupatta with Phulkari-style floral embroidery along both ends, the flower-work Punjab is known for.",Cotton,"Hand wash cold, separately. Dry in shade. Iron on the reverse, avoiding the embroidery.",active
-phulkari-style-cotton-dupatta,,,,,,,,Indigo,,,KL-PSCD-INDIGO,220,shopify,12,deny,manual,1450.00,,TRUE,TRUE,g,,,,,,,,,
-phulkari-style-cotton-dupatta,,,,,,,,Rose,,,KL-PSCD-ROSE,220,shopify,12,deny,manual,1450.00,,TRUE,TRUE,g,,,,,,,,,
+<p><strong>Fabric:</strong> Cotton</p>",Neelkesar,Dupatta,"Women, Dupatta, Phulkari, Embroidered, Gift, Bestseller, Colour_Saffron, Colour_Indigo, Colour_Rose",TRUE,Color,Saffron,,,NK-PSCD-SAFFRON,220,shopify,12,deny,manual,1450.00,,TRUE,TRUE,g,,,,FALSE,Phulkari-style Cotton Dupatta | Neelkesar,"A soft cotton dupatta with Phulkari-style floral embroidery along both ends, the flower-work Punjab is known for.",Cotton,"Hand wash cold, separately. Dry in shade. Iron on the reverse, avoiding the embroidery.",active
+phulkari-style-cotton-dupatta,,,,,,,,Indigo,,,NK-PSCD-INDIGO,220,shopify,12,deny,manual,1450.00,,TRUE,TRUE,g,,,,,,,,,
+phulkari-style-cotton-dupatta,,,,,,,,Rose,,,NK-PSCD-ROSE,220,shopify,12,deny,manual,1450.00,,TRUE,TRUE,g,,,,,,,,,
 indigo-ikat-stole,Indigo Ikat Stole,"<p>A cotton stole in double ikat, where the yarn is tie-dyed before weaving so the pattern appears as the cloth is made. Its soft, blurred edges are the sign of the real thing. Dyed with natural indigo. Wear it as a scarf, over the shoulders, or as a light wrap on summer evenings.</p>
-<p><strong>Fabric:</strong> Ikat cotton</p>",Kesar Loom,Stole,"Unisex, Stole, Ikat, Handloom, Natural dye, Gift, Colour_Indigo",TRUE,Color,Indigo,,,KL-IIS-INDIGO,150,shopify,12,deny,manual,1250.00,,TRUE,TRUE,g,,,,FALSE,Indigo Ikat Stole | Kesar Loom,"A cotton stole in double ikat, where the yarn is tie-dyed before weaving so the pattern appears as the cloth is made.",Ikat cotton,"Hand wash cold or gentle machine wash, inside out. Dry in shade. Iron warm.",active
+<p><strong>Fabric:</strong> Ikat cotton</p>",Neelkesar,Stole,"Unisex, Stole, Ikat, Handloom, Natural dye, Gift, Colour_Indigo",TRUE,Color,Indigo,,,NK-IIS-INDIGO,150,shopify,12,deny,manual,1250.00,,TRUE,TRUE,g,,,,FALSE,Indigo Ikat Stole | Neelkesar,"A cotton stole in double ikat, where the yarn is tie-dyed before weaving so the pattern appears as the cloth is made.",Ikat cotton,"Hand wash cold or gentle machine wash, inside out. Dry in shade. Iron warm.",active
 kota-doria-dupatta,Kota Doria Dupatta,"<p>Airy Kota Doria, woven in the small square checks, called khats, that make it almost weightless. A fine tissue border finishes both ends. Light enough for the hottest days and sheer enough to layer. Four soft colours that pair with almost any kurta in the collection.</p>
-<p><strong>Fabric:</strong> Kota Doria</p>",Kesar Loom,Dupatta,"Women, Dupatta, Kota Doria, Handloom, Colour_Ivory, Colour_Saffron, Colour_Mint, Colour_Rose",TRUE,Color,Ivory,,,KL-KDD-IVORY,120,shopify,12,deny,manual,1350.00,,TRUE,TRUE,g,,,,FALSE,Kota Doria Dupatta | Kesar Loom,"Airy Kota Doria, woven in the small square checks, called khats, that make it almost weightless.",Kota Doria,"Dry clean the first time, then hand wash cold. Dry flat in shade. Iron low on the reverse.",active
-kota-doria-dupatta,,,,,,,,Saffron,,,KL-KDD-SAFFRON,120,shopify,12,deny,manual,1350.00,,TRUE,TRUE,g,,,,,,,,,
-kota-doria-dupatta,,,,,,,,Mint,,,KL-KDD-MINT,120,shopify,12,deny,manual,1350.00,,TRUE,TRUE,g,,,,,,,,,
-kota-doria-dupatta,,,,,,,,Rose,,,KL-KDD-ROSE,120,shopify,12,deny,manual,1350.00,,TRUE,TRUE,g,,,,,,,,,
+<p><strong>Fabric:</strong> Kota Doria</p>",Neelkesar,Dupatta,"Women, Dupatta, Kota Doria, Handloom, Colour_Ivory, Colour_Saffron, Colour_Mint, Colour_Rose",TRUE,Color,Ivory,,,NK-KDD-IVORY,120,shopify,12,deny,manual,1350.00,,TRUE,TRUE,g,,,,FALSE,Kota Doria Dupatta | Neelkesar,"Airy Kota Doria, woven in the small square checks, called khats, that make it almost weightless.",Kota Doria,"Dry clean the first time, then hand wash cold. Dry flat in shade. Iron low on the reverse.",active
+kota-doria-dupatta,,,,,,,,Saffron,,,NK-KDD-SAFFRON,120,shopify,12,deny,manual,1350.00,,TRUE,TRUE,g,,,,,,,,,
+kota-doria-dupatta,,,,,,,,Mint,,,NK-KDD-MINT,120,shopify,12,deny,manual,1350.00,,TRUE,TRUE,g,,,,,,,,,
+kota-doria-dupatta,,,,,,,,Rose,,,NK-KDD-ROSE,120,shopify,12,deny,manual,1350.00,,TRUE,TRUE,g,,,,,,,,,
 ikat-cushion-covers-set-of-2,"Ikat Cushion Covers, set of 2","<p>Two cushion covers in heavy handloom ikat, in indigo and saffron. Hidden zip, piped edges, and the same pattern on both sides. Inserts not included. They're the easiest way to bring handloom into a room: one set changes a sofa.</p>
-<p><strong>Fabric:</strong> Ikat cotton</p>",Kesar Loom,Home,"Home, Cushion, Ikat, Handloom, Gift",TRUE,Size,16 x 16 inch,,,KL-ICCSO-16,350,shopify,12,deny,manual,1100.00,,TRUE,TRUE,g,,,,FALSE,"Ikat Cushion Covers, set of 2 | Kesar Loom","Two cushion covers in heavy handloom ikat, in indigo and saffron.",Ikat cotton,"Machine wash cold, inside out, zip closed. Dry in shade. Iron warm on the reverse.",active
-ikat-cushion-covers-set-of-2,,,,,,,,18 x 18 inch,,,KL-ICCSO-18,350,shopify,12,deny,manual,1250.00,,TRUE,TRUE,g,,,,,,,,,
+<p><strong>Fabric:</strong> Ikat cotton</p>",Neelkesar,Home,"Home, Cushion, Ikat, Handloom, Gift",TRUE,Size,16 x 16 inch,,,NK-ICCSO-16,350,shopify,12,deny,manual,1100.00,,TRUE,TRUE,g,,,,FALSE,"Ikat Cushion Covers, set of 2 | Neelkesar","Two cushion covers in heavy handloom ikat, in indigo and saffron.",Ikat cotton,"Machine wash cold, inside out, zip closed. Dry in shade. Iron warm on the reverse.",active
+ikat-cushion-covers-set-of-2,,,,,,,,18 x 18 inch,,,NK-ICCSO-18,350,shopify,12,deny,manual,1250.00,,TRUE,TRUE,g,,,,,,,,,
 handwoven-table-runner,Handwoven Table Runner,"<p>A cotton table runner, 35 cm wide, woven with saffron and indigo stripes and finished with hand-knotted tassels. Thick enough to protect the table, soft enough to fold away. Made for everyday meals and dressed-up dinners alike. Comes in two lengths.</p>
-<p><strong>Fabric:</strong> Cotton</p>",Kesar Loom,Home,"Home, Table, Handloom, Gift",TRUE,Length,150 cm (4 to 6 seats),,,KL-HTR-150,280,shopify,12,deny,manual,950.00,,TRUE,TRUE,g,,,,FALSE,Handwoven Table Runner | Kesar Loom,"A cotton table runner, 35 cm wide, woven with saffron and indigo stripes and finished with hand-knotted tassels.",Cotton,Machine wash cold. Dry in shade. Iron warm. Comb the tassels straight while damp.,active
-handwoven-table-runner,,,,,,,,180 cm (6 to 8 seats),,,KL-HTR-180,280,shopify,12,deny,manual,1150.00,,TRUE,TRUE,g,,,,,,,,,
+<p><strong>Fabric:</strong> Cotton</p>",Neelkesar,Home,"Home, Table, Handloom, Gift",TRUE,Length,150 cm (4 to 6 seats),,,NK-HTR-150,280,shopify,12,deny,manual,950.00,,TRUE,TRUE,g,,,,FALSE,Handwoven Table Runner | Neelkesar,"A cotton table runner, 35 cm wide, woven with saffron and indigo stripes and finished with hand-knotted tassels.",Cotton,Machine wash cold. Dry in shade. Iron warm. Comb the tassels straight while damp.,active
+handwoven-table-runner,,,,,,,,180 cm (6 to 8 seats),,,NK-HTR-180,280,shopify,12,deny,manual,1150.00,,TRUE,TRUE,g,,,,,,,,,
 gift-set-dupatta-cushion-pair,Gift Set: Dupatta and Cushion Pair,"<p>Our Phulkari-style dupatta with a matching set of two ikat cushion covers, packed in a cloth gift bag with a handwritten card. Save ₹351 against buying them separately. A thoughtful housewarming, wedding or Diwali gift, ready to hand over.</p>
-<p><strong>Fabric:</strong> Cotton</p>",Kesar Loom,Gift Set,"Gift, Gift set, Home, Dupatta, Bundle",TRUE,Colour pair,Saffron and Indigo,,,KL-GSDCP-SAFFRON,600,shopify,12,deny,manual,2199.00,2550.00,TRUE,TRUE,g,,,,FALSE,Gift Set: Dupatta and Cushion Pair | Kesar Loom,"Our Phulkari-style dupatta with a matching set of two ikat cushion covers, packed in a cloth gift bag with a handwritten card.",Cotton,See the care notes for each piece on the card inside.,active
-gift-set-dupatta-cushion-pair,,,,,,,,Ivory and Rust,,,KL-GSDCP-IVORY,600,shopify,12,deny,manual,2199.00,2550.00,TRUE,TRUE,g,,,,,,,,,
-gift-set-dupatta-cushion-pair,,,,,,,,Rose and Charcoal,,,KL-GSDCP-ROSE,600,shopify,12,deny,manual,2199.00,2550.00,TRUE,TRUE,g,,,,,,,,,
+<p><strong>Fabric:</strong> Cotton</p>",Neelkesar,Gift Set,"Gift, Gift set, Home, Dupatta, Bundle",TRUE,Colour pair,Saffron and Indigo,,,NK-GSDCP-SAFFRON,600,shopify,12,deny,manual,2199.00,2550.00,TRUE,TRUE,g,,,,FALSE,Gift Set: Dupatta and Cushion Pair | Neelkesar,"Our Phulkari-style dupatta with a matching set of two ikat cushion covers, packed in a cloth gift bag with a handwritten card.",Cotton,See the care notes for each piece on the card inside.,active
+gift-set-dupatta-cushion-pair,,,,,,,,Ivory and Rust,,,NK-GSDCP-IVORY,600,shopify,12,deny,manual,2199.00,2550.00,TRUE,TRUE,g,,,,,,,,,
+gift-set-dupatta-cushion-pair,,,,,,,,Rose and Charcoal,,,NK-GSDCP-ROSE,600,shopify,12,deny,manual,2199.00,2550.00,TRUE,TRUE,g,,,,,,,,,

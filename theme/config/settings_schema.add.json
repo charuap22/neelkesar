@@ -3,26 +3,26 @@
   "settings": [
     {
       "type": "checkbox",
-      "id": "kl_free_shipping_enabled",
+      "id": "nk_free_shipping_enabled",
       "label": "Show free shipping bar in the cart",
       "default": true
     },
     {
       "type": "number",
-      "id": "kl_free_shipping_threshold",
+      "id": "nk_free_shipping_threshold",
       "label": "Free shipping from (₹)",
       "default": 2999
     },
     {
       "type": "text",
-      "id": "kl_free_shipping_text_away",
+      "id": "nk_free_shipping_text_away",
       "label": "Text before the goal",
       "info": "[amount] is replaced with what's left to spend.",
       "default": "You’re [amount] away from free shipping"
     },
     {
       "type": "text",
-      "id": "kl_free_shipping_text_done",
+      "id": "nk_free_shipping_text_done",
       "label": "Text once reached",
       "default": "You’ve got free shipping!"
     }

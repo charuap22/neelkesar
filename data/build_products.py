@@ -1,4 +1,4 @@
-"""Builds products.csv, the Shopify product import file for the Kesar Loom demo.
+"""Builds products.csv, the Shopify product import file for the Neelkesar demo.
 
 Run: python3 data/build_products.py
 Prices are made up for the demo. Edit PRODUCTS below and run again.
@@ -251,7 +251,7 @@ def body_html(p):
 def sku(p, *parts):
     code = "".join(w[0] for w in p["handle"].split("-"))[:5].upper()
     suffix = "-".join(x.split(" ")[0].upper().replace("(", "") for x in parts if x)
-    return f"KL-{code}-{suffix}" if suffix else f"KL-{code}"
+    return f"NK-{code}-{suffix}" if suffix else f"NK-{code}"
 
 
 def variants(p):
@@ -305,12 +305,12 @@ def main():
                     row.update({
                         "Title": p["title"],
                         "Body (HTML)": body_html(p),
-                        "Vendor": "Kesar Loom",
+                        "Vendor": "Neelkesar",
                         "Type": p["type"],
                         "Tags": ", ".join(tags),
                         "Published": "TRUE",
                         "Gift Card": "FALSE",
-                        "SEO Title": f"{p['title']} | Kesar Loom",
+                        "SEO Title": f"{p['title']} | Neelkesar",
                         "SEO Description": p["description"].split(". ")[0][:155] + ".",
                         "Fabric (product.metafields.custom.fabric)": p["fabric"],
                         "Care (product.metafields.custom.care)": p["care"],

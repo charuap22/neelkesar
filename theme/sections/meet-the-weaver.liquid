@@ -10,13 +10,13 @@
 -%}
 
 <section
-  class="kl-weaver kl-weaver--image-{{ image_side }} color-{{ section.settings.color_scheme }}"
-  id="kl-weaver-{{ section.id }}"
-  aria-labelledby="kl-weaver-heading-{{ section.id }}"
-  style="--kl-pad-top: {{ section.settings.padding_top }}px; --kl-pad-bottom: {{ section.settings.padding_bottom }}px;"
+  class="nk-weaver nk-weaver--image-{{ image_side }} color-{{ section.settings.color_scheme }}"
+  id="nk-weaver-{{ section.id }}"
+  aria-labelledby="nk-weaver-heading-{{ section.id }}"
+  style="--nk-pad-top: {{ section.settings.padding_top }}px; --nk-pad-bottom: {{ section.settings.padding_bottom }}px;"
 >
-  <div class="kl-weaver__inner page-width">
-    <div class="kl-weaver__media">
+  <div class="nk-weaver__inner page-width">
+    <div class="nk-weaver__media">
       {%- if section.settings.image != blank -%}
         {{
           section.settings.image
@@ -26,24 +26,24 @@
             widths: '400, 600, 800, 1000, 1200',
             sizes: '(min-width: 750px) 50vw, 100vw',
             alt: section.settings.image.alt | default: section.settings.weaver_name,
-            class: 'kl-weaver__image'
+            class: 'nk-weaver__image'
         }}
       {%- else -%}
-        {{ 'image' | placeholder_svg_tag: 'kl-weaver__image kl-weaver__image--placeholder' }}
+        {{ 'image' | placeholder_svg_tag: 'nk-weaver__image nk-weaver__image--placeholder' }}
       {%- endif -%}
     </div>
 
-    <div class="kl-weaver__content">
+    <div class="nk-weaver__content">
       {%- if section.settings.eyebrow != blank -%}
-        <p class="kl-weaver__eyebrow">{{ section.settings.eyebrow }}</p>
+        <p class="nk-weaver__eyebrow">{{ section.settings.eyebrow }}</p>
       {%- endif -%}
 
-      <h2 class="kl-weaver__name" id="kl-weaver-heading-{{ section.id }}">
+      <h2 class="nk-weaver__name" id="nk-weaver-heading-{{ section.id }}">
         {{ section.settings.weaver_name }}
       </h2>
 
       {%- if section.settings.village != blank -%}
-        <p class="kl-weaver__village">
+        <p class="nk-weaver__village">
           <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24">
             <path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/>
           </svg>
@@ -52,28 +52,28 @@
       {%- endif -%}
 
       {%- if section.settings.quote != blank -%}
-        <blockquote class="kl-weaver__quote">
+        <blockquote class="nk-weaver__quote">
           {{ section.settings.quote }}
         </blockquote>
       {%- endif -%}
 
       {%- if section.settings.story != blank -%}
-        <div class="kl-weaver__story rte">{{ section.settings.story }}</div>
+        <div class="nk-weaver__story rte">{{ section.settings.story }}</div>
       {%- endif -%}
 
       {%- if weaver_product != blank -%}
-        <a class="kl-weaver__product" href="{{ weaver_product.url }}">
+        <a class="nk-weaver__product" href="{{ weaver_product.url }}">
           {%- if weaver_product.featured_image -%}
             {{
               weaver_product.featured_image
               | image_url: width: 160
-              | image_tag: loading: 'lazy', class: 'kl-weaver__product-image', alt: ''
+              | image_tag: loading: 'lazy', class: 'nk-weaver__product-image', alt: ''
             }}
           {%- endif -%}
-          <span class="kl-weaver__product-text">
-            <span class="kl-weaver__product-label">{{ section.settings.product_label }}</span>
-            <span class="kl-weaver__product-title">{{ weaver_product.title }}</span>
-            <span class="kl-weaver__product-price">{{ weaver_product.price | money }}</span>
+          <span class="nk-weaver__product-text">
+            <span class="nk-weaver__product-label">{{ section.settings.product_label }}</span>
+            <span class="nk-weaver__product-title">{{ weaver_product.title }}</span>
+            <span class="nk-weaver__product-price">{{ weaver_product.price | money }}</span>
           </span>
         </a>
       {%- endif -%}
@@ -82,56 +82,56 @@
 </section>
 
 {% stylesheet %}
-  .kl-weaver {
-    padding-top: var(--kl-pad-top, 48px);
-    padding-bottom: var(--kl-pad-bottom, 48px);
+  .nk-weaver {
+    padding-top: var(--nk-pad-top, 48px);
+    padding-bottom: var(--nk-pad-bottom, 48px);
   }
-  .kl-weaver__inner {
+  .nk-weaver__inner {
     display: grid;
     gap: 2rem;
     align-items: center;
   }
   @media (min-width: 750px) {
-    .kl-weaver__inner {
+    .nk-weaver__inner {
       grid-template-columns: 1fr 1fr;
       gap: 4rem;
     }
-    .kl-weaver--image-right .kl-weaver__media {
+    .nk-weaver--image-right .nk-weaver__media {
       order: 2;
     }
   }
-  .kl-weaver__media {
+  .nk-weaver__media {
     aspect-ratio: 4 / 5;
     overflow: hidden;
     border-radius: 6px;
   }
-  .kl-weaver__image {
+  .nk-weaver__image {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
   }
-  .kl-weaver__image--placeholder {
+  .nk-weaver__image--placeholder {
     background: rgb(0 0 0 / 0.05);
   }
-  .kl-weaver__eyebrow {
+  .nk-weaver__eyebrow {
     text-transform: uppercase;
     letter-spacing: 0.12em;
     font-size: 0.8rem;
     margin: 0 0 0.5rem;
     opacity: 0.75;
   }
-  .kl-weaver__name {
+  .nk-weaver__name {
     margin: 0;
   }
-  .kl-weaver__village {
+  .nk-weaver__village {
     display: flex;
     align-items: center;
     gap: 0.35rem;
     margin: 0.5rem 0 0;
     opacity: 0.8;
   }
-  .kl-weaver__quote {
+  .nk-weaver__quote {
     margin: 1.5rem 0;
     padding-left: 1rem;
     border-left: 3px solid currentColor;
@@ -139,10 +139,10 @@
     line-height: 1.5;
     font-style: italic;
   }
-  .kl-weaver__story {
+  .nk-weaver__story {
     margin-bottom: 1.5rem;
   }
-  .kl-weaver__product {
+  .nk-weaver__product {
     display: inline-flex;
     align-items: center;
     gap: 1rem;
@@ -153,26 +153,26 @@
     color: inherit;
     transition: border-color 0.2s ease;
   }
-  .kl-weaver__product:hover,
-  .kl-weaver__product:focus-visible {
+  .nk-weaver__product:hover,
+  .nk-weaver__product:focus-visible {
     border-color: currentColor;
   }
-  .kl-weaver__product-image {
+  .nk-weaver__product-image {
     width: 64px;
     height: 80px;
     object-fit: cover;
     border-radius: 4px;
   }
-  .kl-weaver__product-text {
+  .nk-weaver__product-text {
     display: flex;
     flex-direction: column;
     gap: 0.15rem;
   }
-  .kl-weaver__product-label {
+  .nk-weaver__product-label {
     font-size: 0.8rem;
     opacity: 0.7;
   }
-  .kl-weaver__product-title {
+  .nk-weaver__product-title {
     font-weight: 600;
   }
 {% endstylesheet %}

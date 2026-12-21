@@ -1,8 +1,8 @@
-# Kesar Loom: a Shopify demo store
+# Neelkesar: a Shopify demo store
 
-A demo Shopify store for **Kesar Loom**, a fictional handloom brand from Ludhiana selling kurtas, dupattas and home textiles. It's built on Shopify's free **Horizon** theme, with custom Liquid sections and blocks that store owners can edit themselves in the theme editor.
+A demo Shopify store for **Neelkesar**, a fictional handloom brand from Ludhiana selling kurtas, dupattas and home textiles. It's built on Shopify's free **Horizon** theme, with custom Liquid sections and blocks that store owners can edit themselves in the theme editor.
 
-> Demo build for my portfolio. Kesar Loom is not a real shop.
+> Demo build for my portfolio. Neelkesar is not a real shop.
 
 ## Custom code
 
@@ -56,9 +56,9 @@ To change products or prices, edit `data/build_products.py` and run `npm run pro
 
 ## Portfolio entry
 
-**Kesar Loom: Shopify store for a handloom clothing brand (demo build)**
+**Neelkesar: Shopify store for a handloom clothing brand (demo build)**
 
-A demo Shopify store I designed and built end to end. Kesar Loom is a fictional handloom brand selling kurtas, dupattas and home textiles.
+A demo Shopify store I designed and built end to end. Neelkesar is a fictional handloom brand selling kurtas, dupattas and home textiles.
 
 - Horizon theme customised to the brand: colours, fonts, header, footer and mobile menu
 - Custom Liquid sections I coded: a Meet the weaver story section, a size guide drawer, a free-shipping progress bar in the cart, a sticky mobile add-to-cart bar and a WhatsApp chat button

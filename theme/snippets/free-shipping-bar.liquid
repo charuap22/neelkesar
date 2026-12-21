@@ -6,13 +6,13 @@
     {% render 'free-shipping-bar' %}
 
   The threshold comes from Theme settings > Free shipping bar
-  (settings.kl_free_shipping_threshold, in rupees). Default ₹2,999.
+  (settings.nk_free_shipping_threshold, in rupees). Default ₹2,999.
   The bar refreshes itself whenever the cart changes, whatever part of the
   theme changed it.
 {%- endcomment -%}
 
 {%- liquid
-  assign threshold_rupees = settings.kl_free_shipping_threshold | default: 2999
+  assign threshold_rupees = settings.nk_free_shipping_threshold | default: 2999
   assign threshold = threshold_rupees | times: 100
   assign total = cart.total_price
   assign remaining = threshold | minus: total
@@ -25,34 +25,34 @@
   endif
 -%}
 
-{%- if settings.kl_free_shipping_enabled != false -%}
-  {{ 'kl-free-shipping-bar.css' | asset_url | stylesheet_tag }}
-  <script src="{{ 'kl-free-shipping-bar.js' | asset_url }}" defer></script>
-  <kl-free-shipping-bar
-    class="kl-fsb{% if remaining == 0 %} is-complete{% endif %}"
+{%- if settings.nk_free_shipping_enabled != false -%}
+  {{ 'nk-free-shipping-bar.css' | asset_url | stylesheet_tag }}
+  <script src="{{ 'nk-free-shipping-bar.js' | asset_url }}" defer></script>
+  <nk-free-shipping-bar
+    class="nk-fsb{% if remaining == 0 %} is-complete{% endif %}"
     data-threshold="{{ threshold }}"
     data-currency="{{ cart.currency.iso_code }}"
-    data-text-away="{{ settings.kl_free_shipping_text_away | default: 'You’re [amount] away from free shipping' | escape }}"
-    data-text-done="{{ settings.kl_free_shipping_text_done | default: 'You’ve got free shipping!' | escape }}"
+    data-text-away="{{ settings.nk_free_shipping_text_away | default: 'You’re [amount] away from free shipping' | escape }}"
+    data-text-done="{{ settings.nk_free_shipping_text_done | default: 'You’ve got free shipping!' | escape }}"
   >
-    <p class="kl-fsb__text" aria-live="polite">
+    <p class="nk-fsb__text" aria-live="polite">
       {%- if remaining == 0 -%}
-        {{ settings.kl_free_shipping_text_done | default: 'You’ve got free shipping!' }}
+        {{ settings.nk_free_shipping_text_done | default: 'You’ve got free shipping!' }}
       {%- else -%}
         {%- assign amount = remaining | money_without_trailing_zeros -%}
-        {%- assign away = settings.kl_free_shipping_text_away | default: 'You’re [amount] away from free shipping' -%}
+        {%- assign away = settings.nk_free_shipping_text_away | default: 'You’re [amount] away from free shipping' -%}
         {{ away | replace: '[amount]', '<strong>[amount]</strong>' | replace: '[amount]', amount }}
       {%- endif -%}
     </p>
     <div
-      class="kl-fsb__track"
+      class="nk-fsb__track"
       role="progressbar"
       aria-label="Progress to free shipping"
       aria-valuemin="0"
       aria-valuemax="100"
       aria-valuenow="{{ percent }}"
     >
-      <div class="kl-fsb__fill" style="--kl-fsb-progress: {{ percent }}%;"></div>
+      <div class="nk-fsb__fill" style="--nk-fsb-progress: {{ percent }}%;"></div>
     </div>
-  </kl-free-shipping-bar>
+  </nk-free-shipping-bar>
 {%- endif -%}
