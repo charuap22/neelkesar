@@ -1,8 +1,12 @@
 # Neelkesar: a Shopify demo store
 
-A demo Shopify store for **Neelkesar**, a fictional handloom brand from Ludhiana selling kurtas, dupattas and home textiles. It's built on Shopify's free **Horizon** theme, with custom Liquid sections and blocks that store owners can edit themselves in the theme editor.
+A demo Shopify store for **Neelkesar**, a fictional handloom brand from Ludhiana selling home textiles: bedcovers, khes, durries, cushions, table linen and towels. It runs on Shopify's free **Atelier** theme, with custom Liquid sections and blocks that store owners can edit themselves in the theme editor.
 
 > Demo build for my portfolio. Neelkesar is not a real shop.
+
+**Store:** [neelkesar-demo.myshopify.com](https://neelkesar-demo.myshopify.com) (password on request) · **Screenshots:** [`portfolio/`](portfolio/)
+
+![Neelkesar home page](portfolio/desktop/01-home-hero.jpg)
 
 ## Custom code
 
@@ -56,30 +60,26 @@ To change products or prices, edit `data/build_products.py` and run `npm run pro
 
 ## Portfolio entry
 
-**Neelkesar: Shopify store for a handloom clothing brand (demo build)**
+**Neelkesar: Shopify store for a handloom home-textiles brand (demo build)**
 
-A demo Shopify store I designed and built end to end. Neelkesar is a fictional handloom brand selling kurtas, dupattas and home textiles.
+A demo Shopify store I designed and built end to end. Neelkesar is a fictional handloom brand from Punjab selling bedcovers, durries, cushions, table linen and towels.
 
-- Horizon theme customised to the brand: colours, fonts, header, footer and mobile menu
-- Custom Liquid sections I coded: a Meet the weaver story section, a size guide drawer, a free-shipping progress bar in the cart, a sticky mobile add-to-cart bar and a WhatsApp chat button
-- 12 products with size and colour variants, set up by CSV import
-- Collection filters for fabric, colour, size and price, with colour swatches
-- Checkout tested with Shopify's test payment gateway, mobile PageSpeed score of [your score]
+- Atelier theme customised to the brand: indigo and saffron palette, announcement bar, header, footer and newsletter signup
+- Home page built from editable sections: full-screen hero, shop-by-room list, featured product, Meet the weaver story and a gifting band
+- Custom Liquid I coded: a Meet the weaver story section, a "Dimensions & care" drawer with a cm / inches switch, a free-shipping progress bar in the cart and a WhatsApp chat button
+- Dimension charts as metaobjects, so each collection shows its own chart
+- 13 products in Living, Bedroom, Dining, Bath and Gifts collections, set up by CSV import
+- Prices in whole rupees (₹2,950) and copy written for Indian shoppers
 
-Store: [link], password: [password]. 90-second walkthrough: [video link]. Code: [GitHub link].
+Store: [neelkesar-demo.myshopify.com](https://neelkesar-demo.myshopify.com) (password on request). Code: [github.com/charuap22/neelkesar](https://github.com/charuap22/neelkesar).
 
-**One line for each bid:** "Here's a demo store I built on Shopify's Horizon theme with my own custom sections: [link] (password: [password]). A 90-second walkthrough is here: [video link]."
+**One line for each bid:** "Here's a demo store I built on Shopify's Atelier theme with my own custom sections: https://neelkesar-demo.myshopify.com (password: ask me). Code and screenshots: https://github.com/charuap22/neelkesar"
 
-### Screenshots to take
+### Screenshots
 
-1. Home page, full length, on desktop
-2. Home page on your phone
-3. A collection with the filters open
-4. A product page with the size guide drawer open
-5. The Meet the weaver section
-6. The cart drawer with the free-shipping bar part-filled
-7. The theme editor showing your section's settings
-8. Your PageSpeed Insights mobile score
-9. The test order confirmation
+| Desktop | Phone |
+|---|---|
+| ![Meet the weaver section](portfolio/desktop/05-home-meet-the-weaver.jpg) | ![Home page on a phone](portfolio/mobile/01-home-hero.jpg) |
+| ![Product page](portfolio/desktop/09-product-bedcover.jpg) | ![Products on a phone](portfolio/mobile/03-home-living-picks.jpg) |
 
-**Walkthrough video:** record your phone screen for 60 to 90 seconds: home, a collection with filters, a product with the size guide, add to cart, then the theme editor. Upload it unlisted on YouTube so clients can watch without a password.
+All 14 shots (9 desktop, 5 phone) are in [`portfolio/`](portfolio/).
