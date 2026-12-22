@@ -12,51 +12,60 @@ A demo Shopify store for **Neelkesar**, a fictional handloom brand from Ludhiana
 
 | File | What it does |
 |---|---|
-| [`theme/sections/meet-the-weaver.liquid`](theme/sections/meet-the-weaver.liquid) | A story section: weaver photo, name, village, quote, short story and a linked product card. Every part is editable in the theme editor, with photo left or right, colour scheme and padding settings. |
-| [`theme/blocks/size-guide.liquid`](theme/blocks/size-guide.liquid) | A "Size guide" link by the size picker that opens a slide-out drawer with a **cm / inches** switch. Charts are metaobjects, so each collection (or product) gets its own chart. Uses a native `<dialog>`: keyboard, focus and Escape work. |
-| [`theme/snippets/free-shipping-bar.liquid`](theme/snippets/free-shipping-bar.liquid) | "You're ₹650 away from free shipping", with an animated bar that fills as items are added. Threshold and text are set in Theme settings. Updates on any cart change, from the theme or an app. |
-| [`theme/blocks/sticky-add-to-cart.liquid`](theme/blocks/sticky-add-to-cart.liquid) | On phones, an add-to-cart bar slides up once the main button scrolls away. It presses the theme's own button, so the chosen variant and cart drawer just work. |
+| [`theme/sections/meet-the-weaver.liquid`](theme/sections/meet-the-weaver.liquid) | A story section: weaver photo, name, village, quote, short story and a linked product card. Every part is editable in the theme editor, with photo left or right, background and text colours, and padding. |
+| [`theme/blocks/size-guide.liquid`](theme/blocks/size-guide.liquid) | A "Dimensions & care" link by the size picker that opens a slide-out drawer with a **cm / inches** switch. Charts are metaobjects, so each collection (or product) gets its own chart: bedding sizes for Bedroom, cushion, throw and rug sizes for Living. Uses a native `<dialog>`: keyboard, focus and Escape work. |
+| [`theme/snippets/free-shipping-bar.liquid`](theme/snippets/free-shipping-bar.liquid) | "You're ₹650 away from free shipping", with an animated bar that fills as items are added. Shown in the cart drawer and on the cart page. Threshold and text are set in Theme settings. Updates on any cart change, from the theme or an app. |
 | [`theme/sections/whatsapp-button.liquid`](theme/sections/whatsapp-button.liquid) | A floating WhatsApp chat button with a ready-made message. On product pages it adds the product name and link. |
+| [`theme/blocks/page-content.liquid`](theme/blocks/page-content.liquid) | Page body with smaller sub-headings and a readable line length, used on the FAQ, Dimensions & care and other content pages. |
+| [`scripts/build_atelier_home.py`](scripts/build_atelier_home.py) | Dresses Atelier from code: colour palette, announcement bar, footer, the home page sections and the product page link. Rerunnable, so the whole look can be rebuilt or tweaked in one place. |
 
 All of it respects `prefers-reduced-motion`, uses scoped CSS, and loads no apps or libraries.
+
+[`theme/blocks/sticky-add-to-cart.liquid`](theme/blocks/sticky-add-to-cart.liquid) is a mobile add-to-cart bar from the earlier Horizon build. It isn't on the Atelier theme.
 
 ## What's in this folder
 
 ```
-theme/        Custom sections, blocks, snippet, assets and a settings fragment to copy into Horizon
-data/         products.csv (12 products, 67 variants) and the script that builds it
-content/      Page copy (Our weavers, Size guide, FAQ, Shipping and returns, Contact) and a Journal post
-docs/         setup-guide.md (start here) and size-charts.md
-scripts/      convert-images.mjs: photos → 4:5 WebP under 200 KB, named after product handles
-images/       raw/<product-handle>/ folders for your photos, and image-credits.txt
+theme/        Custom sections, blocks, snippets and assets, plus the Atelier settings, home page,
+              product page, header and footer that build_atelier_home.py writes
+data/         home-products.csv (11 home textiles, 25 variants) and build_home_products.py that makes it;
+              products.csv is the earlier clothing range, now archived in the store
+content/      Page copy (Our weavers, Dimensions & care, FAQ, Shipping and returns, Contact) and a Journal post
+docs/         setup-guide.md and size-charts.md, written for the first Horizon build
+scripts/      build_atelier_home.py (theme setup) and convert-images.mjs (photos → 4:5 WebP)
+images/       image-credits.txt (every photo, with its photographer) and raw/ folders for your own photos
+portfolio/    Desktop and phone screenshots of the live store
 ```
 
-**To build the store, follow [`docs/setup-guide.md`](docs/setup-guide.md).**
+### Rebuilding the theme
+
+The theme is Shopify's free **Atelier**. With the Shopify CLI logged in to the store, pull it into `atelier/` (kept out of git), then dress and push it:
+
+```bash
+shopify theme pull --theme <theme-id> --path atelier
+```
+
+```bash
+python3 scripts/build_atelier_home.py
+```
+
+```bash
+shopify theme push --theme <theme-id> --path atelier
+```
+
+The custom files in `theme/` go into the same folders in `atelier/`. [`docs/setup-guide.md`](docs/setup-guide.md) still covers the store setup (account, products, collections, pages), but its theme steps are for Horizon.
 
 ## Product images
 
-Use only free libraries whose licence allows use in a store:
+Every photo is from [Pexels](https://help.pexels.com/hc/en-us/articles/360042332714-What-are-the-rules-for-using-Pexels-photos-or-videos), whose licence allows use in a store, and is credited in [`images/image-credits.txt`](images/image-credits.txt). Don't imply the people shown endorse the brand. [Burst](https://shopify.com/stock-photos/), Shopify's free library, works too.
 
-- [Burst](https://shopify.com/stock-photos/), Shopify's free photo library. Read its Free Photo Terms once.
-- [Pexels](https://help.pexels.com/hc/en-us/articles/360042332714-What-are-the-rules-for-using-Pexels-photos-or-videos). Don't imply the people shown endorse the brand.
+Shopify fetches each photo straight from its Pexels address: on a product page, **Add media → link icon → paste the URL**. Photos over 25 megapixels are refused, so add `?auto=compress&cs=tinysrgb&w=2400` to the address.
 
-Search for "handloom", "khadi", "kurta", "Indian textile", "ikat", "cushion" and "weaver". Prefer flat-lays and fabric close-ups: they match each other better than model shots from different photographers. Skip any image with a visible logo or label. Never take photos from Google Images, Instagram or other stores.
+Search for "handloom", "bedspread", "durrie", "cushion", "table runner", "cotton towel" and "weaver". Prefer calm rooms and fabric close-ups, and skip any image with a visible logo, label or printed text. Never take photos from Google Images, Instagram or other stores.
 
-1. Put about 3 photos per product in `images/raw/<product-handle>/`. The first, by file name, becomes the main image. Hero, lookbook and weaver photos go in `images/raw/_site/`.
-2. Run:
+For your own photos, put them in `images/raw/<product-handle>/` and run `npm install`, then `npm run images`. The results in `images/out/` are 4:5 WebP files under 200 KB, named after the product.
 
-   ```bash
-   npm install
-   ```
-
-   ```bash
-   npm run images
-   ```
-
-3. Upload `images/out/` in Shopify under Content → Files, and add each to its product.
-4. Log every image in `images/image-credits.txt`.
-
-To change products or prices, edit `data/build_products.py` and run `npm run products`.
+To change products or prices, edit `data/build_home_products.py` and run `python3 data/build_home_products.py`, then import `data/home-products.csv` under Products → Import.
 
 ## Portfolio entry
 
